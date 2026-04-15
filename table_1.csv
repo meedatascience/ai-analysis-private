@@ -1,0 +1,13 @@
+Variable,Biomarker X=0.0,Biomarker X=1.0
+N,772,3724
+age,50.01 (14.91),50.15 (14.60)
+sex,Male: 395 (51.2%); Female: 377 (48.8%),Male: 1899 (51.0%); Female: 1825 (49.0%)
+race,White: 464 (60.1%); Black: 151 (19.6%); Asian: 81 (10.5%); Other: 76 (9.8%),White: 2258 (60.6%); Black: 697 (18.7%); Asian: 387 (10.4%); Other: 382 (10.3%)
+ethnicity,Non-Hispanic: 629 (81.5%); Hispanic: 143 (18.5%),Non-Hispanic: 3048 (81.8%); Hispanic: 676 (18.2%)
+smoking_status,Never: 378 (49.0%); Former: 250 (32.4%); Current: 144 (18.7%),Never: 1845 (49.5%); Former: 1141 (30.6%); Current: 738 (19.8%)
+alcohol_drinks_per_week,3.02 (1.76),2.97 (1.69)
+vitamin_z,0.0: 528 (68.4%); 1.0: 244 (31.6%),0.0: 2614 (70.2%); 1.0: 1110 (29.8%)
+biomarker_x_percent_vol,0.00 (0.00),0.12 (0.10)
+biomarker_x_percent_area,0.00 (0.00),1.21 (0.91)
+study_time_years,2.82 (1.76),2.73 (1.78)
+hooliganism_event,0.0: 757 (98.1%); 1.0: 15 (1.9%),0.0: 3412 (91.6%); 1.0: 312 (8.4%)
